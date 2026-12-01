@@ -3624,3 +3624,40 @@ products:
     source_url: https://www.amazon.com/dp/B07NDGJR1X
     manufacturer_source: https://www.umbra.com/products/squire-wallmounted-paper-towel-holder
     fit_note: "Checked 2026-11-26 at 2026-11-26T12:03:30.023Z: selected Amazon ASIN, black option, model 1005752-040, UPC 028295543170 and single count verified; enabled purchase offer shipped by Amazon, sold by Hour Loop, no challenge. Brand specification block and description list overall 12.65 x 6.6 x 4.75 inches; feature bullet uses rounded 12.75 x 6.5 x 4.75. Amazon generic overview incorrectly repeats 4.76 for all three axes; article uses brand specification block. Over-cabinet-door, wall and under-shelf use verified from brand; no maximum door thickness verified. Article requires hook, door-closing and loaded-roll clearance checks and does not promise drill-free wall/shelf mounting. Exclude other colors/packs of Multi-Use family, distinguish freestanding Squire. No hands-on testing."
+
+  - asin: B077MLZW5C
+    name: "Londo Remote Control Holder with 5 Pockets, Damson"
+    model: "OTTO150"
+    version: "Damson genuine-leather five-pocket freestanding holder; one unit"
+    first_published: 2026-11-30
+    batch: "scheduled-2026-11-30-1800-America-Chicago"
+    guide: /articles/remote-control-storage-small-living-rooms.html
+    anchor: londo-five-pocket
+    affiliate_url: https://www.amazon.com/dp/B077MLZW5C/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B077MLZW5C
+    manufacturer_source: https://www.amazon.com/dp/B077MLZW5C
+    fit_note: "Checked 2026-11-30 America/Chicago at 2026-12-01T02:59:27.501Z: selected ASIN B077MLZW5C, Damson option, model OTTO150 and UPC 600434893317 verified. Enabled purchase offer shipped and sold by Amazon.com, no challenge. Amazon manufacturer description gives overall 4.7 x 8.5 x 2.8 inches without axis labels, five pockets, genuine leather and suede lining. Generic table labels 4.72 D x 2.76 W x 8.46 H; article does not assign axes or a footprint and explicitly requires a tight-space check. Individual pocket dimensions not verified. Do not repeat universal-fit or tablet-pocket claims from mixed feature bullets. Exclude all colors and pack variants of this five-pocket family. Prior brand-site request returned HTTP 402 and was not bypassed. No hands-on testing."
+  - asin: B0157UGBY6
+    name: "Yamazaki Home Rin Small Desk Organizer, Ash"
+    model: "2731-P"
+    version: "Small; Ash steel-and-wood three-compartment organizer; manufacturer SKU 2732"
+    first_published: 2026-11-30
+    batch: "scheduled-2026-11-30-1800-America-Chicago"
+    guide: /articles/remote-control-storage-small-living-rooms.html
+    anchor: yamazaki-rin-small
+    affiliate_url: https://www.amazon.com/dp/B0157UGBY6/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B0157UGBY6
+    manufacturer_source: https://theyamazakihome.com/products/rin-desk-organizer-small?variant=41790958108759
+    fit_note: "Checked 2026-11-30 America/Chicago at 2026-12-01T03:00:24.614Z: selected ASIN B0157UGBY6, Small Ash variant and Amazon model 2731-P verified. Brand Ash variant SKU 2732, GTIN 4903208027328. Enabled offer shipped/sold by Amazon Germany, no challenge; article notes import offer and asks readers to review seller/delivery/import terms. Manufacturer structured specifications and Amazon manufacturer content agree on 9.84 W x 2.76 D x 4.02 H inches, three compartments and silicone mats. Brand diagram rounds dimensions differently; use matching specifications. Dividers described as not adjustable in specifications but removable in FAQ; omit divider-change claim and unverified opening sizes. Exclude Walnut B0157UGBXW, other colors, packs and large Rin desk-organizer variants. No hands-on testing."
+  - asin: B07VSJY4LP
+    name: "TotalMount Drop-Free Remote Holder for 2 or 3 Remotes, Black"
+    model: "TotalMount_Premium_RH_Large"
+    version: "Black; one pack; two-or-three-remote wall holder with removable adhesive strips"
+    first_published: 2026-11-30
+    batch: "scheduled-2026-11-30-1800-America-Chicago"
+    guide: /articles/remote-control-storage-small-living-rooms.html
+    anchor: totalmount-two-three
+    affiliate_url: https://www.amazon.com/dp/B07VSJY4LP/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B07VSJY4LP
+    manufacturer_source: https://totalmount.com/remote-holders
+    fit_note: "Checked 2026-11-30 America/Chicago at 2026-12-01T02:59:33.305Z: selected ASIN B07VSJY4LP, Black one-pack option, model TotalMount_Premium_RH_Large and UPC 893632002777 verified. Enabled offer sold by TotalMount - Innovelis, Inc., shipped by Amazon, no challenge. Official catalog directly links this ASIN for two or three remotes. Visually checked current Amazon manufacturer diagram: 6 W x 2 D x 4.1 H inches exterior, 5.8 x 1.6-inch interior opening, optional divider. Removable adhesive pull tabs and optional included screws verified; no universal wall-finish compatibility, load rating or damage-free guarantee claimed. Exclude other colors, packs and capacity variants of the Hole-Free/Drop-Free wall-holder family. No hands-on testing."
