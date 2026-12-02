@@ -3661,3 +3661,40 @@ products:
     source_url: https://www.amazon.com/dp/B07VSJY4LP
     manufacturer_source: https://totalmount.com/remote-holders
     fit_note: "Checked 2026-11-30 America/Chicago at 2026-12-01T02:59:33.305Z: selected ASIN B07VSJY4LP, Black one-pack option, model TotalMount_Premium_RH_Large and UPC 893632002777 verified. Enabled offer sold by TotalMount - Innovelis, Inc., shipped by Amazon, no challenge. Official catalog directly links this ASIN for two or three remotes. Visually checked current Amazon manufacturer diagram: 6 W x 2 D x 4.1 H inches exterior, 5.8 x 1.6-inch interior opening, optional divider. Removable adhesive pull tabs and optional included screws verified; no universal wall-finish compatibility, load rating or damage-free guarantee claimed. Exclude other colors, packs and capacity variants of the Hole-Free/Drop-Free wall-holder family. No hands-on testing."
+
+  - asin: B008H2JMFW
+    name: "OXO Brew Twisting Tea Ball"
+    model: "1410280"
+    version: "Stainless-steel ball with black plastic handle; one infuser"
+    first_published: 2026-12-01
+    batch: "scheduled-2026-12-01-1800-America-Chicago"
+    guide: /articles/small-kitchen-loose-leaf-tea-tools.html
+    anchor: oxo-twisting-tea-ball
+    affiliate_url: https://www.amazon.com/dp/B008H2JMFW/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B008H2JMFW
+    manufacturer_source: https://www.oxo.com/twisting-tea-ball.html
+    fit_note: "Checked 2026-12-01 America/Chicago at 2026-12-02T02:11:59.503Z: selected Amazon ASIN, model 1410280 and UPC 719812031026 match; enabled purchase offer shipped/sold by Amazon.com, no challenge. OXO specifies 1.6 x 1.6 x 7 inches, stainless steel and plastic, twisting opening and dishwasher cleaning. Amazon generic 7 x 4.06 inch table conflicts; use brand dimensions. OXO page readable through public web browsing; direct HTTP returned 403 and was not retried or bypassed. Exclude color/pack variants of this twisting-ball family. No universal mug fit or hands-on testing claimed."
+  - asin: B000I68NCS
+    name: "Finum Brewing Basket Medium, Black"
+    model: "63/421.50.00"
+    version: "Medium Black; one stainless-mesh/plastic-frame basket with lid"
+    first_published: 2026-12-01
+    batch: "scheduled-2026-12-01-1800-America-Chicago"
+    guide: /articles/small-kitchen-loose-leaf-tea-tools.html
+    anchor: finum-medium-basket
+    affiliate_url: https://www.amazon.com/dp/B000I68NCS/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B000I68NCS
+    manufacturer_source: https://www.finum.com/permanent-filter/brewing-basket-m/
+    fit_note: "Checked 2026-12-01 America/Chicago at 2026-12-02T02:12:02.241Z: selected Amazon ASIN, Medium Black and model 63/421.50.00 verified; enabled purchase offer shipped by Amazon, sold by KYS Commerce, no challenge. Brand lists 7.3 cm height without lid, 6.0 cm inside diameter and 7.0-9.7 cm outside measurement; article does not interpret the latter as adjustable or promise mug compatibility. Stainless mesh, heat-resistant plastic frame, lid/drip tray and dishwasher care verified. Conflicting generic Amazon tables omitted. Exclude other colors, sizes and packs of this Brewing Basket family. No hands-on testing."
+  - asin: B0006HINDI
+    name: "HARIO ChaCha Kyusu Maru Tea Pot, 450 ml"
+    model: "CHJMN-45T"
+    version: "Clear borosilicate-glass pot and lid; stainless-steel strainer; 450 ml"
+    first_published: 2026-12-01
+    batch: "scheduled-2026-12-01-1800-America-Chicago"
+    guide: /articles/small-kitchen-loose-leaf-tea-tools.html
+    anchor: hario-maru-450
+    affiliate_url: https://www.amazon.com/dp/B0006HINDI/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B0006HINDI
+    manufacturer_source: https://www.hario-usa.com/products/maru-chacha-kyusu-tea-pot
+    fit_note: "Checked 2026-12-01 America/Chicago at 2026-12-02T02:17:46.374Z: selected Amazon ASIN, 450 ml, CHJMN-45T and UPC 885252280871 verified; enabled purchase offer shipped by Amazon, sold by tokyoexport, no challenge. Brand and Amazon agree on W155 x D118 x H95 mm and 450 ml practical capacity. Borosilicate-glass pot/lid and steel strainer verified. Dishwasher permitted; remove strainer before microwave use; no oven, induction or open flame. Manual request returned 403, not bypassed; brand page supplies care facts. Exclude 300 ml B000NVMC4I, 700 ml B0007WTBQ0 and all Maru size/color/pack variants. Distinct from prior HARIO V60 coffee dripper. No hands-on testing."
