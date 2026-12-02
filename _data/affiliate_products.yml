@@ -3698,3 +3698,40 @@ products:
     source_url: https://www.amazon.com/dp/B0006HINDI
     manufacturer_source: https://www.hario-usa.com/products/maru-chacha-kyusu-tea-pot
     fit_note: "Checked 2026-12-01 America/Chicago at 2026-12-02T02:17:46.374Z: selected Amazon ASIN, 450 ml, CHJMN-45T and UPC 885252280871 verified; enabled purchase offer shipped by Amazon, sold by tokyoexport, no challenge. Brand and Amazon agree on W155 x D118 x H95 mm and 450 ml practical capacity. Borosilicate-glass pot/lid and steel strainer verified. Dishwasher permitted; remove strainer before microwave use; no oven, induction or open flame. Manual request returned 403, not bypassed; brand page supplies care facts. Exclude 300 ml B000NVMC4I, 700 ml B0007WTBQ0 and all Maru size/color/pack variants. Distinct from prior HARIO V60 coffee dripper. No hands-on testing."
+
+  - asin: B07LGY5RSG
+    name: "Avantree Neetto HS908 Dual Headphone Stand, Black"
+    model: "HDTB-HS908-BLK-2019"
+    version: "Black dual-headphone stand with shallow tray and push-fit assembly"
+    first_published: 2026-12-02
+    batch: "scheduled-2026-12-02-0600-America-Chicago"
+    guide: /articles/headphone-storage-small-desks.html
+    anchor: avantree-hs908
+    affiliate_url: https://www.amazon.com/dp/B07LGY5RSG/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B07LGY5RSG
+    manufacturer_source: https://avantree.com/products/hs908
+    fit_note: "Checked 2026-12-02 at 2026-12-02T16:54:24.431Z: selected Amazon ASIN, Black option and model HDTB-HS908-BLK-2019 verified; enabled purchase offer shipped by Amazon, sold by AvantreeDirect USA, no challenge. Official brand and Amazon manufacturer specifications agree on 17 x 11 cm base; generic Amazon footprint 6.69 x 4.33 inches corroborates. Brand height 25 cm differs from generic 10.63-inch height; article omits numeric height and requires loaded clearance. Push-fit assembly without screws/tools and two hanging positions verified. Manufacturer gallery visually checked; no stability or universal-fit guarantee claimed. Exclude other colors/packs of HS908 family. No hands-on testing."
+  - asin: B01N0ZMLAH
+    name: "NZXT Puck Cable Management and Headset Mount, White"
+    model: "BA-PUCKR-W1"
+    version: "White silicone magnetic two-piece organizer; one Puck"
+    first_published: 2026-12-02
+    batch: "scheduled-2026-12-02-0600-America-Chicago"
+    guide: /articles/headphone-storage-small-desks.html
+    anchor: nzxt-puck-white
+    affiliate_url: https://www.amazon.com/dp/B01N0ZMLAH/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B01N0ZMLAH
+    manufacturer_source: https://support.nzxt.com/hc/en-us/articles/1260803455510-NZXT-Puck-FAQ
+    fit_note: "Checked 2026-12-02 at 2026-12-02T16:52:16.759Z: selected Amazon ASIN, White, BA-PUCKR-W1 and UPC 815671013170 verified; enabled purchase offer shipped/sold by Amazon Japan, no challenge. Article notes import offer. NZXT FAQ and official manual confirm magnetic-surface requirement and split design; manual says keep away from magnet-sensitive items. B&H exact-model specifications give 8.5 x 8.5 x 4.0 cm, corroborated by PC Case Gear; article attributes measurements to B&H, not conflicting Amazon 4 x 4 x 3 inch generic table. NZXT product route returned 404; official support/manual remained readable. Exclude all Puck colors, packs and special editions, including B06W2G5XPW and B0CDGD5NFB. No hands-on testing."
+  - asin: B00P31BMHG
+    name: "Elevation Lab The Anchor Original Under-Desk Headphone Mount, Black"
+    model: "ANCR"
+    version: "Original Single black silicone adhesive mount with steel reinforcement; not AnchorPro"
+    first_published: 2026-12-02
+    batch: "scheduled-2026-12-02-0600-America-Chicago"
+    guide: /articles/headphone-storage-small-desks.html
+    anchor: elevation-anchor
+    affiliate_url: https://www.amazon.com/dp/B00P31BMHG/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B00P31BMHG
+    manufacturer_source: https://www.elevationlab.com/products/anchor-for-headphones
+    fit_note: "Checked 2026-12-02 at 2026-12-02T16:51:32.536Z: selected Amazon ASIN, Single - The Anchor, Black, model name ANCR, Amazon model number 7W-VTUL-2SVG and UPC 799928940962 verified; enabled offer shipped by Amazon, sold by ElevationLab, no challenge. Official product/support pages confirm two hanging positions, silicone with steel core and supplied 3M adhesive for clean finished surfaces. Support excludes unfinished wood, MDF, fibrous and oily/dirty surfaces, and calls adhesive designed to be permanent. Article gives installation limits rather than inconsistent generic dimensions or an adhesive-force load rating. No damage-free removal claim. Exclude all original/Pro colors and packs from future novelty recommendations. No hands-on testing."
