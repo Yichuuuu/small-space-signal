@@ -3735,3 +3735,39 @@ products:
     source_url: https://www.amazon.com/dp/B00P31BMHG
     manufacturer_source: https://www.elevationlab.com/products/anchor-for-headphones
     fit_note: "Checked 2026-12-02 at 2026-12-02T16:51:32.536Z: selected Amazon ASIN, Single - The Anchor, Black, model name ANCR, Amazon model number 7W-VTUL-2SVG and UPC 799928940962 verified; enabled offer shipped by Amazon, sold by ElevationLab, no challenge. Official product/support pages confirm two hanging positions, silicone with steel core and supplied 3M adhesive for clean finished surfaces. Support excludes unfinished wood, MDF, fibrous and oily/dirty surfaces, and calls adhesive designed to be permanent. Article gives installation limits rather than inconsistent generic dimensions or an adhesive-force load rating. No damage-free removal claim. Exclude all original/Pro colors and packs from future novelty recommendations. No hands-on testing."
+  - asin: B00L2BH9T6
+    name: "Dreamfarm Lemon Fluicer Fold-Flat Citrus Juicer"
+    model: "DFFU3451"
+    version: "Yellow Lemon size, marketed as 10 inch; polypropylene and stainless steel; single tool"
+    first_published: 2026-12-02
+    batch: "scheduled-2026-12-02-1800-America-Chicago"
+    guide: /articles/manual-citrus-juicers-small-kitchens.html
+    anchor: dreamfarm-fluicer-lemon
+    affiliate_url: https://www.amazon.com/dp/B00L2BH9T6/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B00L2BH9T6
+    manufacturer_source: https://us.dreamfarm.com/fluicer/
+    fit_note: "Checked 2026-12-02 America/Chicago at 2026-12-03T00:01:50.232Z: exact selected ASIN, Lemon variant and model DFFU3451 verified; enabled new purchase offer, sold by Dreamfarm and shipped by Amazon, no challenge. Current official specifications give 25 x 10.4 cm (9.8 x 4.1 inches); Amazon 9.84 x 4.09 inches corroborates. Flat-folding design, two-handle sideways operation, seed catcher and dishwasher care verified. Linked size is for lemons/limes, not oranges. Article gives length/width, not an independently measured folded thickness or extraction-performance claim. Exclude color/size/pack variants of Fluicer, including B00L2BH7C0, B00L2BHC20 and B0DP5ZK6SV; do not count the steel variant B0H96FGDWR as a future novelty recommendation without substantive review. No hands-on testing."
+  - asin: B0007VO0DA
+    name: "OXO Good Grips Wooden Reamer"
+    model: "1064758"
+    version: "Single natural beechwood handheld citrus reamer"
+    first_published: 2026-12-02
+    batch: "scheduled-2026-12-02-1800-America-Chicago"
+    guide: /articles/manual-citrus-juicers-small-kitchens.html
+    anchor: oxo-wooden-reamer
+    affiliate_url: https://www.amazon.com/dp/B0007VO0DA/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B0007VO0DA
+    manufacturer_source: https://www.oxo.com/wooden-reamer.html
+    fit_note: "Checked 2026-12-02 America/Chicago at 2026-12-03T00:01:52.793Z: selected ASIN, model 1064758 and UPC 719812013299 verified; enabled new offer sold/shipped by Amazon.com, no challenge. Official OXO page retrieved through web browsing specifies 6.3 x 1.6 x 1.6 inches, solid beechwood and no dishwasher. Amazon generic 0.6-inch width/depth conflicts and is not used; Amazon care says hand wash and promptly dry. Article explains separate bowl/strainer/measure needs and twisting operation. Direct HTTP retrieval of OXO returned 403 and was not bypassed; official content was readable through the web tool. Exclude other packs/finishes of this same wooden-reamer model. No hands-on testing."
+  - asin: B01B7HSI76
+    name: "OXO Good Grips Small Citrus Juicer"
+    model: "11155800"
+    version: "Yellow small juicer with 2.5-fluid-ounce marked collection cup and strainer; not the larger 2-in-1 model"
+    first_published: 2026-12-02
+    batch: "scheduled-2026-12-02-1800-America-Chicago"
+    guide: /articles/manual-citrus-juicers-small-kitchens.html
+    anchor: oxo-small-citrus-juicer
+    affiliate_url: https://www.amazon.com/dp/B01B7HSI76/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B01B7HSI76
+    manufacturer_source: https://www.oxo.com/small-citrus-juicer.html
+    fit_note: "Checked 2026-12-02 America/Chicago at 2026-12-03T00:02:48.114Z: selected Small/Small Juicer variant, ASIN, model 11155800 and UPC 719812045597 verified; enabled new offer sold/shipped by Amazon.com, no challenge. Amazon confirms 2.5 oz marked cup, reamer dish seating on cup, pouring spout and disassembly. Official OXO page confirms strainer and dishwasher care, and publishes 3.7 x 3.7 x 7.6 inches without specifying assembled versus packaged dimensions; article explicitly preserves that limitation and requires confirmation for tight drawer clearance. No precise drawer-fit guarantee. Exclude other colors/packs of this model; larger B07PY5HP46 model 11263400 was inspected but not selected. No hands-on testing."
