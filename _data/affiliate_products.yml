@@ -3807,3 +3807,42 @@ products:
     source_url: https://www.amazon.com/dp/B001N3JEPK
     manufacturer_source: https://janibell.com/products/champ-250
     fit_note: "Checked 2026-12-03 America/Chicago at 2026-12-03T12:04:55.444Z: exact ASIN and model M250LSS verified; enabled new purchase offer shipped by Amazon and sold by Honest Medical, no challenge. Official Janibell Champ 250 page links directly to this ASIN, confirming product identity. Amazon product dimensions 10 x 9 x 19.25 inches used with explicit attribution; official website 245 x 275 x 510 mm measurements are labeled outer-box packaging and are not used as pail dimensions. Official two-page English manual visually inspected: ready to use, front access door, downward removal of filled liner, door-mounted cutter and tying the next bag; refill changes require top frame access. Pedal, inner trap door, carry handle and included scoop corroborated by product page/Amazon. Article requires overhead/front/pedal access and makes no odor, bag-life or capacity-duration guarantee. Older litterchamp.com site could not be reached; current Janibell source and manual available. Exclude colors/packs of M250 family. No hands-on testing."
+
+  - asin: B0986BL4MR
+    name: "Joseph Joseph Viva Pedestal Mirror with Cosmetic Organizer"
+    model: "75001"
+    version: "Shell; Amazon style Large with Mirror; pedestal mirror with concealed storage"
+    first_published: 2026-12-05
+    batch: "scheduled-2026-12-05-0600-America-Chicago"
+    guide: /articles/vanity-mirrors-small-shared-spaces.html
+    anchor: viva-pedestal
+    affiliate_url: https://www.amazon.com/dp/B0986BL4MR/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B0986BL4MR
+    manufacturer_source: https://us.josephjoseph.com/products/viva-pedestal-mirror-with-cosmetic-organiser-shell
+    fit_note: "Amazon checked 2026-12-05T22:03:13.483Z: selected ASIN, model 75001, Shell, enabled Add to cart, new offer sold and shipped by Amazon.com; no challenge. Manufacturer specifies closed H23 x W21 x D18.5 cm, open H40.5 x W21 x D16.5 cm; Amazon erroneous 21.5-inch width not used. Concealed compartment, removable divider, adjustable main mirror and magnetic 3x mirror. Distinct pedestal design, not the previously recommended Viva compact drawer organizer 75003 (B098691B5P), not just a new color or size of that organizer."
+
+  - asin: B0BXFQ1Q4B
+    name: "Conair LED-Lighted Compact Mirror"
+    model: "BE13"
+    version: "White; Pocket Mirror; 1x/3x; two CR2025 coin batteries"
+    first_published: 2026-12-05
+    batch: "scheduled-2026-12-05-0600-America-Chicago"
+    guide: /articles/vanity-mirrors-small-shared-spaces.html
+    anchor: conair-compact
+    affiliate_url: https://www.amazon.com/dp/B0BXFQ1Q4B/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B0BXFQ1Q4B
+    manufacturer_source: https://www.conair.com/led-lighted-compact-mirror/BE13.html
+    fit_note: "Amazon checked 2026-12-05T22:03:58.847Z: selected ASIN and Pocket Mirror style, white title and pictured case, UPC 074108465559, 1x/3x magnification and two CR2025 batteries match Conair BE13 product information and instruction booklet; enabled Add to cart, sold and shipped by Amazon.com, no challenge. Selected size label 4.7 inches L x 3 W reported with open-footprint limitation. Generic Frame Color Black and inconsistent manufacturer dimensional field not used; no closed or open envelope inferred. Amazon battery-never-runs-out claim rejected; manual requires replacement. Conair page accessible via web tool; local requests reached PX challenge and no bypass attempted. BE13 official manual: https://www.conair.com/on/demandware.static/-/Library-Sites-usConairShared/default/dwb3002b9c/Instructional%20Booklets/BE13.pdf . B07M7D9RVJ is a different 12x suction model despite a secondary source calling it BE13; excluded."
+
+  - asin: B0H62RY13C
+    name: "simplehuman Sensor Mirror Fold, 5x"
+    model: "ST3079"
+    version: "5-inch, 5x magnification, Brushed Stainless Steel, USB-C rechargeable"
+    first_published: 2026-12-05
+    batch: "scheduled-2026-12-05-0600-America-Chicago"
+    guide: /articles/vanity-mirrors-small-shared-spaces.html
+    anchor: simplehuman-fold
+    affiliate_url: https://www.amazon.com/dp/B0H62RY13C/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B0H62RY13C
+    manufacturer_source: https://www.simplehuman.com/products/sensor-mirror-fold-5x-magnification
+    fit_note: "Amazon checked 2026-12-05T22:05:01.917Z: selected ASIN, 5x Brushed, UPC 838810030371 matches manufacturer ST3079 variant; enabled Add to cart, sold and shipped by Amazon.com, no challenge. Brand linked dimension diagram visually checked: 5.7 W x 4.5 D x 11.7 H inches in illustrated upright position; matches Amazon 11.7 L x 5.7 W. Search summary rounded differently; primary diagram used. Folded case dimensions not stated. Two stand heights, swiveling head, proximity light, USB-C charging and case verified. Exclude 10x B0GTR7XPRL and other finish variants B0H62VRJV9/B0HKLQDQ2Z as future novelty; no battery-duration or color-accuracy performance claim."
