@@ -3846,3 +3846,42 @@ products:
     source_url: https://www.amazon.com/dp/B0H62RY13C
     manufacturer_source: https://www.simplehuman.com/products/sensor-mirror-fold-5x-magnification
     fit_note: "Amazon checked 2026-12-05T22:05:01.917Z: selected ASIN, 5x Brushed, UPC 838810030371 matches manufacturer ST3079 variant; enabled Add to cart, sold and shipped by Amazon.com, no challenge. Brand linked dimension diagram visually checked: 5.7 W x 4.5 D x 11.7 H inches in illustrated upright position; matches Amazon 11.7 L x 5.7 W. Search summary rounded differently; primary diagram used. Folded case dimensions not stated. Two stand heights, swiveling head, proximity light, USB-C charging and case verified. Exclude 10x B0GTR7XPRL and other finish variants B0H62VRJV9/B0HKLQDQ2Z as future novelty; no battery-duration or color-accuracy performance claim."
+
+  - asin: B01GPMH590
+    name: "HARIO Mini-Slim Plus Ceramic Coffee Mill"
+    model: "MSS-1DTB"
+    version: "Mini-Slim Plus; ceramic burr; detachable crank"
+    first_published: 2026-12-05
+    batch: "scheduled-2026-12-05-1800-America-Chicago"
+    guide: /articles/manual-coffee-grinders-small-kitchens.html
+    anchor: hario-mini-slim
+    affiliate_url: https://www.amazon.com/dp/B01GPMH590/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B01GPMH590
+    manufacturer_source: https://www.hario-usa.com/products/ceramic-coffee-mill-mini-plus
+    fit_note: "Amazon checked 2026-12-06T05:31:48.261Z (December 5 America/Chicago): exact selected ASIN/title and enabled new purchase offer, shipped by Amazon and sold by Press 18, no challenge. Manufacturer product MSS-1DTB and matching Amazon 150 x 72 x 220 mm and 24 g bullets establish slim version, not Skerton Plus. Official size W150 x D72 x H220 mm; official capacity explicitly Coffee Grounds 24 g. Conflicting Amazon generic 13.34 g capacity not used. Detachable handle, ceramic burr and mixed-material construction verified. Handle-removed storage envelope not established. No dishwasher, grinding-performance or hands-on claim. Exclude other Mini-Slim Plus colors/listings as future novelty."
+
+  - asin: B0BZHJ4RLJ
+    name: "TIMEMORE Chestnut C3S PRO Manual Coffee Grinder"
+    model: "C3S PRO BLACK-US"
+    version: "Black; C3S PRO; folding crank; 20 g model"
+    first_published: 2026-12-05
+    batch: "scheduled-2026-12-05-1800-America-Chicago"
+    guide: /articles/manual-coffee-grinders-small-kitchens.html
+    anchor: timemore-c3s-pro
+    affiliate_url: https://www.amazon.com/dp/B0BZHJ4RLJ/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B0BZHJ4RLJ
+    manufacturer_source: https://www.timemore.com/products/c3-series
+    fit_note: "Amazon checked 2026-12-06T05:31:50.906Z (December 5 America/Chicago): selected ASIN, Black, model C3S PRO BLACK-US, enabled new purchase offer shipped by Amazon and sold by TIMEMORE COFFEE FLAGSHIP; no challenge. Official C3 series page specifically assigns 20 g to C3 S Pro; 30 g belongs to Max models. Pro pull-to-fold handle, S2C660 stainless burr and ESP finer adjustment distinction verified. Selected Amazon bullets specify 530 g and brush cleaning; product gallery visually checked and labeled C3s PRO, including NO WASHING instruction. Folded envelope not verified, no tight-drawer fit promise. Amazon vague 52 mm size and third-party-only height not used. Exclude duplicate C3S Pro listings B0CC4Z32F8, B0FPPSM187, B0F6XK6KVL and white B0CC4Y9NVM as future novelty. No flavor, speed or testing claims."
+
+  - asin: B0CMPSFHV8
+    name: "KINGrinder P2 Lightweight Manual Coffee Grinder"
+    model: "2BP2001-BK"
+    version: "Black P2; ABS body; SUS420 stainless burr; 20 g bean capacity"
+    first_published: 2026-12-05
+    batch: "scheduled-2026-12-05-1800-America-Chicago"
+    guide: /articles/manual-coffee-grinders-small-kitchens.html
+    anchor: kingrinder-p2
+    affiliate_url: https://www.amazon.com/dp/B0CMPSFHV8/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B0CMPSFHV8
+    manufacturer_source: https://www.kingrinder.com/store/products/p2
+    fit_note: "Amazon checked 2026-12-06T05:32:21.052Z (December 5 America/Chicago): exact ASIN, Black, model 2BP2001-BK, enabled new purchase offer shipped by Amazon and sold by KINGrinder; no challenge. Official P2 page confirms ABS body, 330 g, up to 20 g beans per batch, SUS420 conical burr recommended for drip coffee, tool-free disassembly and included brush. Amazon selected-product dimension image visually inspected: body 13 cm high x 5 cm across and 14 cm handle; 13 cm arrow excludes crank. A+ body size 13 x 5 cm corroborates. Conflicting generic 2.48 x 2.48 x 5.31 inch table not used. Manufacturer own GBP store out of stock does not negate independently observed Amazon offer; no live stock statement published. P0/P1 not selected; exclude P2 color/pack duplicates. No hands-on performance claims."
