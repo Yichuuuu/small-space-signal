@@ -4000,3 +4000,42 @@ products:
     source_url: https://www.amazon.com/dp/B005SA85PE
     manufacturer_source: https://www.lekue.com/us/ice-box-white/
     fit_note: "Amazon checked 2026-12-08T21:39:10.470Z: exact selected ASIN, model 880223, White, Standard; enabled new Add to cart and Buy Now offer shipped and sold by Amazon.com, no challenge. Selected component table and product image were inspected; official White Ice Box page confirms SKU 880223, one box with silicone ice-making lid, ABS box, length 22.5 cm / 8.9 inches, width 12.5 cm / 4.9 inches, height 12 cm / 4.7 inches. Amazon bullet referring to four trays conflicts with selected components and manufacturer page; not published. Advertised 132-cube storage is not represented as one-batch yield and is omitted from recommendation. Do not describe entire box as silicone or promise a sealed travel container. Exclude black B005SA85T0, red B00VLNB72A and other color/pack variants of the same Ice Box as future novelty. No hands-on testing claim."
+
+  - asin: B07GTC4NCV
+    name: "Tovolo Collapsible Microwave Splatter Cover, Medium"
+    model: "81-31531"
+    version: "Charcoal; Medium (10 inch) selector, 10.5-inch outside width; one cover"
+    first_published: 2026-12-10
+    batch: "scheduled-2026-12-10-0600-America-Chicago"
+    guide: /articles/microwave-tools-small-kitchen-storage.html
+    anchor: tovolo-microwave-cover
+    affiliate_url: https://www.amazon.com/dp/B07GTC4NCV/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B07GTC4NCV
+    manufacturer_source: https://tovolo.com/products/collapsible-microwave-food-cover-medium?variant=44828038725666
+    fit_note: "Amazon checked 2026-12-10T17:07:55.111Z: exact selected ASIN, Charcoal, Medium (10 inch), one count, model 81-31531, UPC 848113031531; enabled new Add to cart and Buy Now, shipped by Amazon, sold by Spectrum Diversified Designs, no challenge. Amazon and official brand page confirm 10.5 x 10.5 inch footprint, 3-inch expanded height, vents, handle, folding silicone section and dishwasher care; selected Amazon bullet limits plate/bowl diameter to under 10 inches. Amazon and brand FAQ say 0.75-inch collapsed height, while brand specifications say about 1 inch; article discloses discrepancy and advises at least 1 inch of storage allowance rather than an exact-fit promise. Material is silicone and plastic, not claimed entirely silicone. Not airtight; no guarantee of even heating, zero splatter or universal microwave fit. Exclude same-design colors, sizes and packs, including red B000SOS7WG, from future novelty. No hands-on testing."
+
+  - asin: B00NF9CT0C
+    name: "Lekue Microwave Popcorn Maker, Standard"
+    model: "881640"
+    version: "Red; Standard; 2.8-liter bowl with lid"
+    first_published: 2026-12-10
+    batch: "scheduled-2026-12-10-0600-America-Chicago"
+    guide: /articles/microwave-tools-small-kitchen-storage.html
+    anchor: lekue-popcorn-maker
+    affiliate_url: https://www.amazon.com/dp/B00NF9CT0C/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B00NF9CT0C
+    manufacturer_source: https://www.lekue.com/us/microwave-popcorn-red/
+    fit_note: "Amazon checked 2026-12-10T17:07:58.094Z: exact selected ASIN, Red, Standard, model 881640, one count, bowl with lid and recipes, 2.8 liters; enabled Buy New Add to cart and Buy Now offer shipped and sold by Amazon.com, no challenge. Official US SKU 881640 confirms 2.8 liters, 20.5 x 20.5 cm / 8.1 x 8.1 inch footprint, folding silicone bowl and dishwasher care. Native product photo inspected. Official and Amazon specification height is 6 cm / 2.4 inches but Amazon folding bullet says 3 inches; article budgets at least 3 inches for storage and does not claim either is operating height. Fully opened bowl plus lid clearance must be checked; no precise expanded height adopted from secondary listings or older-model catalogs. Official recipe uses 800 W and marked fill lines; bowl volume is not kernel fill quantity. No fixed cooking time, kernel yield, health benefit, airtight seal, oven permission or tested performance claimed. Exclude same-family Mini, XL, colors and packs, including two-mini B08HN9FFRD, from future novelty."
+
+  - asin: B00FDXV7S8
+    name: "Nordic Ware Compact Bacon Rack"
+    model: "60110Z"
+    version: "Compact ridged tray without a lid"
+    first_published: 2026-12-10
+    batch: "scheduled-2026-12-10-0600-America-Chicago"
+    guide: /articles/microwave-tools-small-kitchen-storage.html
+    anchor: nordic-ware-bacon-rack
+    affiliate_url: https://www.amazon.com/dp/B00FDXV7S8/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B00FDXV7S8
+    manufacturer_source: https://www.nordicware.com/products/compact-bacon-rack/
+    fit_note: "Amazon checked 2026-12-10T17:08:00.445Z: exact selected ASIN and title, model 60110Z, 10 x 8 x 1 inch product dimensions; enabled new Add to cart and Buy Now offer shipped and sold by JCJI Enterprise Inc, no challenge. Native photo inspected: compact ridged tray without lid. Official Nordic Ware materials reference https://www.nordicware.com/materials/ explicitly lists 60110Z and 60110 as the compact bacon tray with UPC 011172601100; erroneous generic Amazon manufacturer field TV Non-Branded Items is not used. Official product page gives interior 8.8 x 7.6 x 0.8 inches, distinguished from selected Amazon overall size. Ridges and nonoverlapping-strip use verified. Hand wash; brand advises against dishwasher and prohibits broiler/toaster oven. No guaranteed crispness, fixed timing, strip count, universal rotating clearance or lid compatibility claimed. Earlier direct brand HTTP responses were empty; official specifications and model mapping were verified through the web reader, not inferred from the empty files. Exclude three-pack B081K9LWKJ, other same-tray packs, colors and lid bundles from future novelty. No hands-on testing."
