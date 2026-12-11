@@ -4039,3 +4039,41 @@ products:
     source_url: https://www.amazon.com/dp/B00FDXV7S8
     manufacturer_source: https://www.nordicware.com/products/compact-bacon-rack/
     fit_note: "Amazon checked 2026-12-10T17:08:00.445Z: exact selected ASIN and title, model 60110Z, 10 x 8 x 1 inch product dimensions; enabled new Add to cart and Buy Now offer shipped and sold by JCJI Enterprise Inc, no challenge. Native photo inspected: compact ridged tray without lid. Official Nordic Ware materials reference https://www.nordicware.com/materials/ explicitly lists 60110Z and 60110 as the compact bacon tray with UPC 011172601100; erroneous generic Amazon manufacturer field TV Non-Branded Items is not used. Official product page gives interior 8.8 x 7.6 x 0.8 inches, distinguished from selected Amazon overall size. Ridges and nonoverlapping-strip use verified. Hand wash; brand advises against dishwasher and prohibits broiler/toaster oven. No guaranteed crispness, fixed timing, strip count, universal rotating clearance or lid compatibility claimed. Earlier direct brand HTTP responses were empty; official specifications and model mapping were verified through the web reader, not inferred from the empty files. Exclude three-pack B081K9LWKJ, other same-tray packs, colors and lid bundles from future novelty. No hands-on testing."
+
+  - asin: B085HG3YDF
+    name: "Smead 12 Pocket Poly Project Organizer"
+    model: "89207"
+    version: "Letter size; bright-color pockets with dark cover; one organizer"
+    first_published: 2026-12-10
+    batch: "scheduled-2026-12-10-1800-America-Chicago"
+    guide: /articles/portable-stationery-shared-table.html
+    anchor: smead-project-organizer
+    affiliate_url: https://www.amazon.com/dp/B085HG3YDF/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B085HG3YDF
+    fit_note: "Amazon checked 2026-12-11T00:00:09.065Z (December 10 Chicago): exact ASIN, model 89207, UPC 086486892070, one letter-size organizer; enabled new Add to cart and Buy Now, shipped and sold by Amazon.com, no challenge. Native photo and product table inspected. Selected specifications: 11.75 x 10.25 x 0.5 inches; supports 8.5 x 11 inch letter paper; 12 slash pockets on six dividers, spiral binding, reusable tabs, poly material. Title calls cover gray, color field calls it black; article discloses both and identifies by model/configuration. Thickness is not represented as a loaded clearance guarantee. Water resistance does not imply sealed waterproof protection. Older Smead product URL now returns 404 after brand-site migration; cached brand description and secondary retailer dimensions are not used as current primary evidence. Exclude same-family colors and packs, including 89206 / B072J873DF. No hands-on testing."
+
+  - asin: B01LY1242G
+    name: "KOKUYO NEO CRITZ Large Pen Case"
+    model: "F-VBF181-1"
+    version: "Large; Black x Dark Gray; one case"
+    first_published: 2026-12-10
+    batch: "scheduled-2026-12-10-1800-America-Chicago"
+    guide: /articles/portable-stationery-shared-table.html
+    anchor: kokuyo-neocritz-large
+    affiliate_url: https://www.amazon.com/dp/B01LY1242G/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B01LY1242G
+    manufacturer_source: https://www.kokuyo.com/en/stationery/category/bag-pouch/pencase/7976/
+    fit_note: "Amazon checked 2026-12-11T00:00:25.000Z (December 10 Chicago): exact ASIN and model F-VBF181-1, Large, Black x Dark Gray, one count; enabled new Add to cart and Buy Now, shipped by Amazon, sold by Fun Fun Hobby Japan (display includes Duties Included), no challenge. Native image inspected. Official model page confirms JAN 4901480323282, external W90 x D55 x H205 mm, polyester outer/interior and PP core, two-way zipper, upper-half fold-down pen-stand use. Brand warns sewn dimensions vary and front small-item area is not a separate pocket. No internal-length, exact pen-count, rigid-protection or spill-resistance guarantee. Exclude NEO CRITZ colors, regular-size versions, Large versions and packs from future novelty; do not confuse regular F-VBF180 dimensions with selected Large F-VBF181."
+
+  - asin: B004WMW97O
+    name: "LIHIT LAB A4 Bag-in-Bag"
+    model: "A7554-24"
+    version: "Black; A4 slim A-7554; 10 x 13.8 inch selector; one insert"
+    first_published: 2026-12-10
+    batch: "scheduled-2026-12-10-1800-America-Chicago"
+    guide: /articles/portable-stationery-shared-table.html
+    anchor: lihit-a4-bag-in-bag
+    affiliate_url: https://www.amazon.com/dp/B004WMW97O/ref=nosim?tag=smallspace09b-20
+    source_url: https://www.amazon.com/dp/B004WMW97O
+    manufacturer_source: https://www.eng.lihit-lab.com/a-7554/
+    fit_note: "Amazon checked 2026-12-11T00:00:27.533Z (December 10 Chicago): exact ASIN, A7554-24, GTIN 04903419842277, Black, 10 x 13.8 inch selector, one insert; enabled new Add to cart and Buy Now, shipped by Amazon and sold by Thunder Japan, no challenge. Native image and selected variant inspected. Official A-7554 page retrieved HTTP 200 confirms #24 Black, external W350 x D17 x H255 mm, polyester, one double-zip main compartment, two flat pockets, two gusseted pockets and three pen pockets. Erroneous Amazon generic 3.94-inch cube dimensions, 25-liter capacity and oil-rubbed finish are not adopted. Filled pocket depth and internal fit not guaranteed; no specific laptop compatibility or claim that Smead organizer nests inside. Photo has no tote handles or shoulder strap. Exclude A-7554 colors and packs, A5 A-7553 and related size variants from future novelty. No hands-on testing."
